@@ -1,7 +1,6 @@
 # GAME_PROGRAM-EX--1
 # EX:1 Implementing various effects in a material such as emissive, roughness and metallic properties in Unreal Engine
-Name : Kurapati Vishnu Vardhan Reddy
-
+Name : Suwetha T
 Reg NO : 212225040446
 
 # Aim:
